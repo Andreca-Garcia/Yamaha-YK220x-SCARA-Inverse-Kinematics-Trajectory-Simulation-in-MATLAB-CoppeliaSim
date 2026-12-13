@@ -1,8 +1,10 @@
 # Yamaha YK220x SCARA — Kinematics, Trajectory Planning & Digital Twin
+
 <kbd>MATLAB</kbd> <kbd>CoppeliaSim</kbd> <kbd>4-DOF SCARA</kbd> <kbd>Kinematics & Trajectory Planning</kbd> <kbd>RMSE: 4.08e-16 m</kbd>
+
 **Analytical Inverse Kinematics, Cubic Spline Trajectory Generation, and CoppeliaSim Validation**  
 *MECH 370: Robotics 1 — Embry-Riddle Aeronautical University, Prescott (Fall 2026)*  
-**Author:** Andreca Garcia 
+**Author:** Andreca Garcia
 
 ---
 
