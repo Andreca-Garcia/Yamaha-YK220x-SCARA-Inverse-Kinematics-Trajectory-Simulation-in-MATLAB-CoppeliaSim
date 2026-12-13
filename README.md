@@ -1,9 +1,8 @@
 # Yamaha YK220x SCARA — Kinematics, Trajectory Planning & Digital Twin
-
 ![MATLAB](https://shields.io)
 ![CoppeliaSim](https://shields.io)
 ![DOF](https://shields.io)
-![Tracking RMSE](https://shields.io)
+![RMSE](https://shields.io)
 
 **Analytical Inverse Kinematics, Cubic Spline Trajectory Generation, and CoppeliaSim Validation**  
 *MECH 370: Robotics 1 — Embry-Riddle Aeronautical University, Prescott (Fall 2026)*  
